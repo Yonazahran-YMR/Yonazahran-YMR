@@ -10,6 +10,6 @@
 
 <h3>Let's connect</h3>
 
-<a href="https://yonazhr.vercel.app"><img src="assets/btn-portfolio.svg" alt="Portfolio" height="40"/></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/yonazhrn/"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="40"/></a>
+<a href="https://yonazhrn.vercel.app"><img src="assets/btn-portfolio.svg" alt="Portfolio" height="40"/></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/yonazhrn/"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="40"/></a>
 
 </div>
