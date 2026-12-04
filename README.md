@@ -6,6 +6,4 @@
 
 <img src="assets/system.svg" alt="Planets and moons" width="100%"/>
 
-<sub>[github](https://github.com/Yonazahran-YMR) / [portfolio](https://github.com/Yonazahran-YMR)</sub>
-
 </div>
