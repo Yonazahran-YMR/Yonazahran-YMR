@@ -1,5 +1,5 @@
 <div align="center">
-
+<hr>
 <img src="assets/solar.svg" alt="Solar system of my stack" width="100%"/>
 <hr>
 <img src="assets/profile.svg" alt="Yonazahran Yoga Meinendra Rizky" width="100%"/>
